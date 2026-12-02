@@ -26,6 +26,7 @@ Use lowercase project folder names without spaces.
 | OpenLocalCharacter | Privacy Policy | https://kz370.github.io/legal/openlocalcharacter/privacy |
 | OpenLocalCharacter | Terms of Use | https://kz370.github.io/legal/openlocalcharacter/terms |
 | Kings' Fortresses | Privacy Policy | https://kz370.github.io/legal/kingsfortresses/privacy |
+| Tank Bash | Privacy Policy | https://kz370.github.io/legal/tankbash/privacy |
 
 The old address `openlocalcharacter/privacy-policy/` redirects to `openlocalcharacter/privacy`.
 
